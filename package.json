@@ -1,0 +1,24 @@
+{
+  "name": "meu-app",
+  "version": "1.0.0",
+  "description": "meu aplicativo back-end",
+  "keywords": [
+    "Web",
+    "Back-end"
+  ],
+  "homepage": "https://github.com/AugustoGon/01-dwbe-node-basico#readme",
+  "bugs": {
+    "url": "https://github.com/AugustoGon/01-dwbe-node-basico/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AugustoGon/01-dwbe-node-basico.git"
+  },
+  "license": "ISC",
+  "author": "Augusto Goncalves",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
